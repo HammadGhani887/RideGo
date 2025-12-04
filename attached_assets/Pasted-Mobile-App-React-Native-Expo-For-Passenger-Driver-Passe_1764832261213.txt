@@ -1,0 +1,188 @@
+Mobile App (React Native + Expo)
+
+For Passenger & Driver
+
+Passenger Features
+
+Splash + Login / Signup (mock auth, no backend now)
+
+Home:
+
+Enter pickup & drop locations
+
+Select vehicle type (Bike, Car, Sedan, Van — dynamic JSON)
+
+Show estimated fare (mock calculation)
+
+Book now or schedule ride
+
+Booking Status:
+
+Pending → Assigned → Arriving → Started → Completed
+
+Ride Details:
+
+Driver info (name, phone, vehicle, car number)
+
+ETA / Distance
+
+Live tracking (mock map)
+
+Ride History
+
+Profile (edit info)
+
+Notifications (in-app placeholders for now)
+
+Driver Features
+
+Driver Login
+
+Driver Dashboard
+
+Assigned Rides:
+
+Accept / Reject ride
+
+View passenger info
+
+Start Ride / End Ride
+
+Driver Profile
+
+Driver Earnings (mock)
+
+Online / Offline toggle
+
+Driver cannot see fare/payment info
+
+2️⃣ Admin Panel (Separate React.js Web App)
+Features
+
+Admin Login
+
+Dashboard:
+
+Total Drivers
+
+Total Rides
+
+Active Trips
+
+Revenue (mock)
+
+Manage Drivers:
+
+Add / Edit / Delete
+
+Upload documents (license, CNIC, vehicle papers)
+
+Driver status (Active/Inactive)
+
+Manage Vehicles & Vehicle Types
+
+Manage Pricing:
+
+Base fare
+
+Per km
+
+Per minute
+
+Manage Rides:
+
+View all requests
+
+Accept / Reject
+
+Assign drivers manually
+
+Real-Time Monitoring (mock)
+
+Notifications:
+
+Push / SMS / WhatsApp placeholders
+
+Responsive design for desktop + mobile web
+
+3️⃣ Architecture & Folder Structure
+Mobile App
+/src
+  /passenger
+    /screens
+    /components
+  /driver
+    /screens
+    /components
+  /context
+  /data (mock JSON: drivers.json, vehicles.json, users.json, rides.json)
+  /hooks
+  /utils
+
+Web Admin Panel
+/admin
+  /screens
+  /components
+  /context
+  /data (mock JSON same as mobile)
+  /utils
+
+Navigation
+
+Mobile App → React Navigation / Expo Router
+
+PassengerStack
+
+DriverStack
+
+Admin Panel → React Router Web Stack
+
+State Management
+
+React Context + Reducers
+
+All mock data in JSON files (ready to replace with backend later)
+
+4️⃣ UI / UX
+
+Modern transport theme
+
+Blue / Yellow color palette
+
+Card-based UI for rides & drivers
+
+Responsive for mobile & desktop web
+
+Placeholder Google Maps images / polylines
+
+Clean, minimal, user-friendly
+
+5️⃣ Technical Requirements
+
+Mobile App runs on Expo: Android / iOS / Web (optional)
+
+Admin Panel runs on React.js Web
+
+Use mock JSON / in-memory storage
+
+Must run on Replit free tier
+
+Provide setup instructions:
+
+npm install
+npx expo start   # Mobile
+npm start        # Web Admin
+
+6️⃣ AI Output Requirements
+
+Full Mobile App code (Passenger + Driver)
+
+Full Web Admin Panel code
+
+Navigation & routing
+
+Mock data JSON
+
+Reusable components
+
+Instructions to run on Replit / local
