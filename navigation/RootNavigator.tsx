@@ -9,6 +9,7 @@ import SignUpScreen from "@/screens/auth/SignUpScreen";
 import PassengerTabNavigator from "@/navigation/PassengerTabNavigator";
 import DriverTabNavigator from "@/navigation/DriverTabNavigator";
 import RideTrackingScreen from "@/screens/passenger/RideTrackingScreen";
+import LocationPickerScreen from "@/screens/passenger/LocationPickerScreen";
 import ActiveRideScreen from "@/screens/driver/ActiveRideScreen";
 
 export type RootStackParamList = {
@@ -18,6 +19,11 @@ export type RootStackParamList = {
   DriverTabs: undefined;
   RideTracking: { rideId: string };
   ActiveRide: { rideId: string };
+  LocationPicker: {
+    mode: "pickup" | "dropoff" | "both";
+    initialPickup?: { lat: number; lon: number; address?: string } | null;
+    initialDropoff?: { lat: number; lon: number; address?: string } | null;
+  };
 };
 
 const Stack = createNativeStackNavigator<RootStackParamList>();
@@ -55,6 +61,15 @@ export default function RootNavigator() {
             options={{
               headerShown: true,
               headerTitle: "Ride Status",
+              presentation: "modal",
+            }}
+          />
+          <Stack.Screen
+            name="LocationPicker"
+            component={LocationPickerScreen}
+            options={{
+              headerShown: true,
+              headerTitle: "Select Locations",
               presentation: "modal",
             }}
           />

@@ -40,6 +40,11 @@
       ],
       "expo-web-browser"
     ],
+    "extra": {
+      "EXPO_PUBLIC_LOCATIONIQ_KEY": "pk.cc8dc593bac5dbfc84ddfacfe001d5d5",
+      "EXPO_PUBLIC_ORS_KEY": "eyJvcmciOiI1YjNjZTM1OTc4NTExMTAwMDFjZjYyNDgiLCJpZCI6ImI1ZDg1NmNiMDRjYTRlZjdiNTIyOGIxZDMxNGM3NDk3IiwiaCI6Im11cm11cjY0In0=",
+      "EXPO_PUBLIC_MAPTILER_KEY": "zxtn4DbctL6KbRgSKmho"
+    },
     "experiments": {
       "reactCompiler": true
     }

@@ -421,7 +421,7 @@ export function AppProvider({ children }: { children: ReactNode }) {
     updateRideStatus(rideId, "cancelled");
   };
 
-  const getVehicleTypes = () => vehicleTypes;
+  const getVehicleTypes = () => vehicleTypes.filter((v) => v.id === "sedan");
 
   const getDriverVehicle = () => {
     if (!state.currentDriver) return undefined;
